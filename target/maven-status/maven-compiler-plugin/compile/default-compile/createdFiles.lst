@@ -1,0 +1,9 @@
+application\LoginController.class
+application\User.class
+application\AppointmentController.class
+application\Database.class
+application\Main.class
+application\CheckInController.class
+application\Patient.class
+application\Appointment.class
+application\NewPatientController.class

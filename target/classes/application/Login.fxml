@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="278.0" prefWidth="468.0" style="-fx-background-color: #9B1B30;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.LoginController">
+   <children>
+      <Label layoutX="55.0" layoutY="36.0" prefHeight="30.0" prefWidth="357.0" text="Clinic Appointment &amp; Record System" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtUser" layoutX="159.0" layoutY="96.0" promptText="Enter username" />
+      <Button fx:id="btnLogin" layoutX="203.0" layoutY="166.0" mnemonicParsing="false" text="Log In" />
+      <Label fx:id="lblError" layoutX="129.0" layoutY="209.0" prefHeight="22.0" prefWidth="236.0" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="Arial Narrow" size="18.0" />
+         </font></Label>
+      <Label fx:id="lblErrorInvCred" layoutX="168.0" layoutY="231.0" prefHeight="18.0" prefWidth="131.0" textFill="WHITE">
+         <font>
+            <Font name="Arial Narrow" size="18.0" />
+         </font>
+      </Label>
+      <Separator layoutY="69.0" prefHeight="0.0" prefWidth="468.0" />
+      <PasswordField fx:id="txtPass" layoutX="159.0" layoutY="126.0" promptText="Enter password" />
+   </children>
+</AnchorPane>
